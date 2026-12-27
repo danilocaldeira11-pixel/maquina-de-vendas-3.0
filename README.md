@@ -1,0 +1,1 @@
+# maquina-de-vendas-3.0
